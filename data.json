@@ -1,0 +1,453 @@
+{
+  "business": {
+    "business_name": "Zenith Projects",
+    "legal_name": "Zenith Projects LLP",
+    "tagline": "Government tendering, public procurement and manpower supply, Lucknow",
+    "hero_title": "Government tenders, procurement contracts and manpower supply.",
+    "hero_sub": "Zenith Projects LLP files tenders, bids for public procurement contracts and delivers the work once it is awarded. We also supply manpower to organisations that need a dependable work force.",
+    "about_title": "What Zenith Projects does",
+    "about_intro": "Zenith Projects LLP is a Lucknow firm working in public procurement. We track government tenders, prepare the documents, submit our bids and take up the contracts we win. We also supply manpower for work sites, offices and projects. Send us your requirement and we will tell you plainly whether we can take it up.",
+    "city": "Lucknow, Uttar Pradesh",
+    "address": "H No. 592/KN-086SA, Ward Ibrahimpur, Sakoorpur, Nilmatha, Lucknow, Uttar Pradesh 226002",
+    "gstin": "09AAEFZ5507H1ZX",
+    "contact1_name": "Pravin Singh",
+    "phone": "+91 94527 03008",
+    "whatsapp": "919452703008",
+    "phone2": "+91 99365 62376",
+    "email": "zenithprojectsllp@gmail.com",
+    "hours_text": "Mon-Sat: 10:00 AM - 7:00 PM (Sunday closed)",
+    "open_hour": 10.0,
+    "close_hour": 19.0,
+    "years": "2026",
+    "google_form_url": "https://forms.gle/REPLACE_WITH_YOUR_FORM",
+    "map_embed_url": "https://www.google.com/maps?q=Sakoorpur+Nilmatha+Lucknow+226002&output=embed",
+    "map_directions_url": "https://www.google.com/maps/search/?api=1&query=Sakoorpur+Nilmatha+Lucknow+226002"
+  },
+  "brands": [
+    {
+      "name": "Brand One",
+      "logo": ""
+    },
+    {
+      "name": "Brand Two",
+      "logo": ""
+    },
+    {
+      "name": "Brand Three",
+      "logo": ""
+    }
+  ],
+  "products": [
+    {
+      "id": "ZP-001",
+      "name": "Silent Diesel Generator 62.5 kVA",
+      "category": "Commercial",
+      "brand": "Brand One",
+      "image": "",
+      "specs": [
+        "Rated output: 62.5 kVA",
+        "Engine: 4-cylinder water cooled",
+        "Acoustic enclosure",
+        "Auto start panel"
+      ],
+      "brochure": "",
+      "in_stock": true
+    },
+    {
+      "id": "ZP-002",
+      "name": "Home Backup Generator 7.5 kVA",
+      "category": "Residential",
+      "brand": "Brand Two",
+      "image": "",
+      "specs": [
+        "Rated output: 7.5 kVA",
+        "Single phase",
+        "Key start",
+        "Low noise canopy"
+      ],
+      "brochure": "",
+      "in_stock": true
+    },
+    {
+      "id": "ZP-003",
+      "name": "Industrial Water Pump 5 HP",
+      "category": "Commercial",
+      "brand": "Brand Two",
+      "image": "",
+      "specs": [
+        "Power: 5 HP",
+        "Head: up to 60 m",
+        "Cast iron body",
+        "ISI marked motor"
+      ],
+      "brochure": "",
+      "in_stock": true
+    },
+    {
+      "id": "ZP-004",
+      "name": "Genuine Air Filter Kit",
+      "category": "Spares",
+      "brand": "Brand One",
+      "image": "",
+      "specs": [
+        "Fits the 62.5 kVA range",
+        "Genuine OEM part",
+        "Replace every 250 hours"
+      ],
+      "brochure": "",
+      "in_stock": true
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Tender and bid participation",
+      "text": "We follow tender notices from government departments, prepare the technical and financial documents, and file the bid before the deadline."
+    },
+    {
+      "title": "Public procurement contracts",
+      "text": "When a bid is awarded to us, we take up the contract and carry out the work or supply as the work order asks, with proper GST billing."
+    },
+    {
+      "title": "Manpower supply",
+      "text": "We provide workers for sites, offices and departments for the period you need. Tell us how many people, what skills, and where."
+    },
+    {
+      "title": "Paperwork that holds up",
+      "text": "We are a GST-registered LLP in Lucknow. Invoices, agreements and records are kept in order for departments and auditors."
+    }
+  ],
+  "testimonials": [],
+  "chat": {
+    "welcome": "Hello, I'm Zenith, the virtual assistant of {company}. I can tell you what we do and help you reach the team. Pick a topic below or type your question.",
+    "teaser": "Hi, I'm Zenith. Ask me about tenders, contracts or manpower supply.",
+    "fallback": {
+      "a": "I could not find an answer to that. The team can help you directly:\n{name1}: {phone}, {phone2}",
+      "links": [
+        {
+          "text": "WhatsApp",
+          "url": "{wa}"
+        },
+        {
+          "text": "Call {phone}",
+          "url": "{tel}"
+        },
+        {
+          "text": "Send enquiry",
+          "url": "{form}"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What do you do?",
+        "chip": true,
+        "keywords": [
+          "what do you do",
+          "what does",
+          "services",
+          "your work",
+          "your business",
+          "tell me about",
+          "who are you",
+          "about you",
+          "about zenith",
+          "about company"
+        ],
+        "a": "{company} works in public procurement. We file government tenders and bids, take up the contracts we are awarded, and supply manpower for work sites and offices.",
+        "links": [
+          {
+            "text": "Read more",
+            "url": "#why"
+          }
+        ]
+      },
+      {
+        "q": "Government tenders",
+        "chip": true,
+        "keywords": [
+          "tender",
+          "bid",
+          "bidding",
+          "participate",
+          "eprocure"
+        ],
+        "a": "Yes. We follow tender notices from government departments, prepare the documents, file the bid and take part in the bidding. If we are awarded the work, we carry out the contract.",
+        "links": [
+          {
+            "text": "Ask about a tender",
+            "url": "{wa}"
+          }
+        ]
+      },
+      {
+        "q": "Manpower supply",
+        "chip": true,
+        "keywords": [
+          "manpower",
+          "man power",
+          "labour",
+          "labor",
+          "worker",
+          "staff",
+          "workforce",
+          "work force",
+          "employee",
+          "guard",
+          "supervisor",
+          "helper",
+          "technician"
+        ],
+        "a": "We supply manpower for work sites, offices and projects, for the period you need. To plan it, we need the number of people, the skills required, the work location and the duration.",
+        "links": [
+          {
+            "text": "Send requirement",
+            "url": "{wa}"
+          },
+          {
+            "text": "Use the form",
+            "url": "{form}"
+          }
+        ]
+      },
+      {
+        "q": "Public procurement",
+        "chip": false,
+        "keywords": [
+          "procurement",
+          "contract",
+          "government",
+          "govt",
+          "department",
+          "work order",
+          "supply order",
+          "psu"
+        ],
+        "a": "In public procurement, a department invites bids for goods, services or works. We bid for these, and for the contracts we win we deliver against the work order and bill with GST.",
+        "links": [
+          {
+            "text": "Talk to the team",
+            "url": "{wa}"
+          }
+        ]
+      },
+      {
+        "q": "Get a quote",
+        "chip": true,
+        "keywords": [
+          "quote",
+          "quotation",
+          "price",
+          "pricing",
+          " rate",
+          "cost",
+          "charges",
+          "how much",
+          "estimate",
+          " fee"
+        ],
+        "a": "Rates depend on the work. For manpower they depend on the number of people, their skills and the duration, and for contracts on the scope of work. Send us the details and the team will reply with a quote.",
+        "links": [
+          {
+            "text": "Send details",
+            "url": "{form}"
+          },
+          {
+            "text": "WhatsApp",
+            "url": "{wa}"
+          }
+        ]
+      },
+      {
+        "q": "How does it work?",
+        "chip": false,
+        "keywords": [
+          "how does it work",
+          "how it works",
+          "process",
+          "procedure",
+          "how to start",
+          "how to hire",
+          "how do i hire",
+          "get started"
+        ],
+        "a": "Share your requirement on WhatsApp or through the form: what you need, how many people or what work, the location and the dates. The team reviews it and replies with the next step.",
+        "links": [
+          {
+            "text": "Share requirement",
+            "url": "{form}"
+          }
+        ]
+      },
+      {
+        "q": "Book a visit",
+        "chip": true,
+        "keywords": [
+          "appointment",
+          "book a",
+          "meeting",
+          " meet",
+          "schedule"
+        ],
+        "a": "You can book a visit or a call-back through the form. Choose a day and the team will confirm by phone.",
+        "links": [
+          {
+            "text": "Open booking form",
+            "url": "{form}"
+          }
+        ]
+      },
+      {
+        "q": "Location & hours",
+        "chip": true,
+        "keywords": [
+          "where",
+          "address",
+          "location",
+          "located",
+          "office",
+          "direction",
+          "map",
+          "hours",
+          "timing",
+          "open",
+          "sunday",
+          "saturday"
+        ],
+        "a": "We are at {address}.\nOpen {hours}.",
+        "links": [
+          {
+            "text": "Get directions",
+            "url": "{map}"
+          }
+        ]
+      },
+      {
+        "q": "GST details",
+        "chip": false,
+        "keywords": [
+          "gst",
+          "gstin",
+          "registered",
+          "registration",
+          "invoice",
+          "bill",
+          "legal",
+          "llp",
+          "certificate"
+        ],
+        "a": "{company} is a GST-registered LLP in {city}. GSTIN: {gstin}. We issue proper GST invoices.",
+        "links": []
+      },
+      {
+        "q": "Contact us",
+        "chip": true,
+        "keywords": [
+          "contact",
+          "phone",
+          "call",
+          "number",
+          "whatsapp",
+          "talk",
+          "speak",
+          "reach",
+          "mobile",
+          "email",
+          "mail"
+        ],
+        "a": "You can reach us here:\n{name1}: {phone}, {phone2}\nEmail: {email}",
+        "links": [
+          {
+            "text": "Call {phone}",
+            "url": "{tel}"
+          },
+          {
+            "text": "Call {phone2}",
+            "url": "{tel2}"
+          },
+          {
+            "text": "WhatsApp",
+            "url": "{wa}"
+          }
+        ]
+      },
+      {
+        "q": "Who to speak to",
+        "chip": false,
+        "keywords": [
+          "pravin",
+          "owner",
+          "partner",
+          "director"
+        ],
+        "a": "Our contact person is {name1}: {phone}, {phone2}.",
+        "links": []
+      },
+      {
+        "q": "Jobs",
+        "chip": false,
+        "keywords": [
+          "job",
+          "jobs",
+          "vacancy",
+          "hiring",
+          "recruit",
+          "career",
+          "apply",
+          "employment"
+        ],
+        "a": "For job enquiries, please call or message the team with your name, skill and location, and they will tell you what is currently open.",
+        "links": [
+          {
+            "text": "WhatsApp",
+            "url": "{wa}"
+          }
+        ]
+      },
+      {
+        "q": "Service area",
+        "chip": false,
+        "keywords": [
+          "area",
+          "city",
+          "cities",
+          "outside",
+          "other state",
+          "across",
+          "pan india",
+          "serve"
+        ],
+        "a": "We are based in {city}. Tell us the location and the requirement, and the team will confirm whether we can take it up.",
+        "links": [
+          {
+            "text": "Send requirement",
+            "url": "{wa}"
+          }
+        ]
+      },
+      {
+        "q": "Hello",
+        "chip": false,
+        "keywords": [
+          " hi ",
+          " hello ",
+          " hey ",
+          "namaste",
+          "good morning",
+          "good evening",
+          "good afternoon"
+        ],
+        "a": "Hello! How can I help you today? You can ask about tenders, contracts, manpower or how to reach us.",
+        "links": []
+      },
+      {
+        "q": "Thanks",
+        "chip": false,
+        "keywords": [
+          "thank"
+        ],
+        "a": "You are welcome. If you need anything else, I am here.",
+        "links": []
+      }
+    ]
+  }
+}
